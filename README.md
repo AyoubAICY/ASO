@@ -8,7 +8,6 @@
 
 A modular security framework designed to inspect AI-agent prompts, coordinate security decisions, govern memory access, control tool execution and protect sensitive secrets throughout an agent's execution lifecycle.
 
-<div>you can install ASO library via this 🖇️: [ASO](https://pypi.org/project/aso-security/)</div>
 [Architecture](#architecture) ·
 [Security Pipeline](#security-pipeline) ·
 [Core Components](#core-components) ·
@@ -22,6 +21,9 @@ A modular security framework designed to inspect AI-agent prompts, coordinate se
 
 ---
 
+you can install ASO library via this 🖇️: [ASO](https://pypi.org/project/aso-security/)
+
+---
 ## 1. Overview
 
 **AgentSecurityOrchestrator (ASO)** is a modular security orchestration library designed to introduce a dedicated security layer between AI agents and the resources they interact with.
