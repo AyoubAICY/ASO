@@ -8,6 +8,7 @@
 
 A modular security framework designed to inspect AI-agent prompts, coordinate security decisions, govern memory access, control tool execution and protect sensitive secrets throughout an agent's execution lifecycle.
 
+you can install ASO library via this 🖇️: [ASO](https://pypi.org/project/aso-security/)
 [Architecture](#architecture) ·
 [Security Pipeline](#security-pipeline) ·
 [Core Components](#core-components) ·
